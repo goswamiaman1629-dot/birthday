@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happy Birthday bachha 💖</title>
+
+<style>
+body {
+  margin: 0;
+  background: linear-gradient(45deg, #ff4da6, #0b3d91);
+  color: white;
+  text-align: center;
+  font-family: Arial;
+  overflow: hidden;
+}
+
+h1 {
+  margin-top: 40px;
+  font-size: 45px;
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 10px white; }
+  to { text-shadow: 0 0 30px yellow; }
+}
+
+.name {
+  font-size: 35px;
+  color: yellow;
+  animation: slide 3s infinite;
+}
+
+@keyframes slide {
+  0% { transform: translateX(-100%); }
+  50% { transform: translateX(0); }
+  100% { transform: translateX(100%); }
+}
+
+img {
+  width: 200px;
+  border-radius: 20px;
+  margin-top: 20px;
+  box-shadow: 0 0 20px white;
+}
+
+.cake {
+  font-size: 80px;
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+
+button {
+  padding: 12px 25px;
+  font-size: 18px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 10px;
+  background: yellow;
+  cursor: pointer;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>🎉 Happy Birthday 🎉</h1>
+
+<div class="name">❤️ ALIZUUU ❤️</div>
+
+<img src="https://i.imgur.com/3ZQ3ZQX.png" alt="photo">
+
+<p>hey bachha once again happy birthday 💖</p>
+<p>Always stay happy bachha (with me)😊</p>
+
+<div class="cake">🎂</div>
+
+<button onclick="surprise()">Click for Surprise 🎁</button>
+
+<audio id="music" src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"></audio>
+
+<script>
+function surprise() {
+  document.body.innerHTML = `
+  <h1>💖 I Love You bachha💖</h1>
+  <p>tu meri ikloti si hai🌍❤️</p>
+  <h2>Forever Together 💑</h2>
+  `;
+  document.body.style.background = "black";
+  document.getElementById("music").play();
+}
+</script>
+
+</body>
+  </html>
